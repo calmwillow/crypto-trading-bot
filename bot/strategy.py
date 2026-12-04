@@ -1,7 +1,7 @@
 import pandas as pd
 
 
-def ma_signal(closes, fast=9, slow=21):
+def ma_signal(closes, fast=12, slow=26):
     s = pd.Series(closes)
     f = s.rolling(fast).mean()
     sl = s.rolling(slow).mean()
